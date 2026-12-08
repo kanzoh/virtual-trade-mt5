@@ -31,7 +31,7 @@ MT5 の EA（自動売買プログラム）を、**入金していないリア�
 
 ## ダウンロード
 
-**[VirtualTrade_v1.0.zip をダウンロード](../../releases/latest/download/VirtualTrade_v1.0.zip)**（約 13 MB）
+**[VirtualTrade_v1.0.1.zip をダウンロード](../../releases/latest/download/VirtualTrade_v1.0.1.zip)**（約 13 MB）
 
 zip を展開して、中の「はじめにお読みください.txt」と「取扱説明書.pdf」をお読みください。
 
